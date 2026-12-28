@@ -10,7 +10,7 @@ Reflex 2 x Frame Gen is a custom low-latency modification designed specifically 
 The goal is simple. Enjoy the visual smoothness of Frame Generation while bringing camera responsiveness closer to the experience of playing without it.
 Key Features
 
-<img width="137" height="28" alt="image" src="https://github.com/user-attachments/assets/f353b974-f5ae-4bc0-a665-6350e6f889ba" /> <img width="210" height="28" alt="image" src="https://github.com/user-attachments/assets/ad47446e-a191-4d49-8e32-39593cb3170a" />  <img width="118" height="28" alt="image" src="https://github.com/user-attachments/assets/9a2407ac-2c09-4c7b-a93b-d543cd29c40e" /> <img width="125" height="28" alt="image" src="https://github.com/user-attachments/assets/405a0f61-270e-4aea-84bd-b6bd365fdaf1" />
+ <img width="210" height="28" alt="image" src="https://github.com/user-attachments/assets/ad47446e-a191-4d49-8e32-39593cb3170a" />  <img width="118" height="28" alt="image" src="https://github.com/user-attachments/assets/9a2407ac-2c09-4c7b-a93b-d543cd29c40e" /> <img width="125" height="28" alt="image" src="https://github.com/user-attachments/assets/405a0f61-270e-4aea-84bd-b6bd365fdaf1" />
 
 <img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/a060c492-da13-46f3-9ba3-440364ba3b06" />
 
