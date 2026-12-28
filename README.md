@@ -43,7 +43,6 @@ Key Features
 - No telemetry or diagnostic recording by CDWarp
 - No additional frame buffering by the correction algorithm
 - Lightweight GPU processing
-- ReShade-free integration
 
 How It Works
 The game renders a frame using camera information sampled during the rendering process. By the time that frame is ready for presentation, the mouse may have already moved further.
@@ -69,7 +68,7 @@ Installation
 6. Enable DLSS Frame Generation.
 7. Press Insert and open the FrameWarp tab.
 
-Controls
+Controls 
 Key	Function
 Insert	Open OptiScaler menu
 F10	Enable or disable FrameWarp
@@ -81,6 +80,7 @@ HUD Protection	Standard
 DLSS Frame Generation	Enabled
 OptiScaler FG Input	NoFG
 OptiScaler FG Output	NoFG
+
 Uninstallation
 Close the game and run Uninstall.bat.
 
